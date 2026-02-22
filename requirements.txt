@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pandas
+lightgbm
+joblib
+yfinance
+scikit-learn
